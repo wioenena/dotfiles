@@ -46,18 +46,20 @@
     "sql": true,
     "bearded-theme": true,
     "toml": true,
-    "oxc": true
+    "oxc": true,
+    "catppuccin": true
   },
   "autosave": {
     "after_delay": {
       "milliseconds": 5000
     }
   },
-  "buffer_font_family": "JetBrains Mono",
-  "buffer_font_size": 16,
+  "buffer_font_family": "Iosevka Term SS08",
+  "buffer_font_size": 20,
   "buffer_font_weight": 600.0,
   "buffer_font_features": {
-    "calt": false
+    "calt": true,
+    "dlig": true
   },
   "icon_theme": "Symbols Icon Theme",
   "inlay_hints": {
@@ -73,10 +75,10 @@
     "show_close_button": "hover",
     "show_diagnostics": "all"
   },
-  "theme": "Bearded Theme Arc Blueberry",
+  "theme": "Catppuccin Mocha",
   "ui_font_size": 18.0,
   "terminal": {
-    "font_family": "JetBrainsMono Nerd Font",
+    "font_family": "Iosevka Term SS08",
     "font_features": {
       "calt": true
     }
