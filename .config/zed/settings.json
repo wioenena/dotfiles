@@ -54,7 +54,7 @@
       "milliseconds": 5000
     }
   },
-  "buffer_font_family": "Iosevka Term SS08",
+  "buffer_font_family": "Victor Mono",
   "buffer_font_size": 20,
   "buffer_font_weight": 600.0,
   "buffer_font_features": {
