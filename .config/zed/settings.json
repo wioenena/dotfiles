@@ -1,4 +1,5 @@
 {
+  "ui_font_family": "Segoe UI",
   "restore_on_startup": "launchpad",
   "cursor_animation": {
     "enabled": true
@@ -47,14 +48,15 @@
     "bearded-theme": true,
     "toml": true,
     "oxc": true,
-    "catppuccin": true
+    "catppuccin": true,
+    "dark-discord": true
   },
   "autosave": {
     "after_delay": {
       "milliseconds": 5000
     }
   },
-  "buffer_font_family": "Victor Mono",
+  "buffer_font_family": "JetBrains Mono",
   "buffer_font_size": 20,
   "buffer_font_weight": 600.0,
   "buffer_font_features": {
@@ -75,10 +77,10 @@
     "show_close_button": "hover",
     "show_diagnostics": "all"
   },
-  "theme": "Catppuccin Mocha",
+  "theme": "Bearded Theme Vivid Black",
   "ui_font_size": 18.0,
   "terminal": {
-    "font_family": "Iosevka Term SS08",
+    "font_family": "JetBrainsMono Nerd Font",
     "font_features": {
       "calt": true
     }
@@ -187,6 +189,7 @@
           "granularity": {
             "group": "module"
           },
+          "preferPrelude": true,
           "prefix": "self"
         },
         "inlayHints": {
@@ -197,6 +200,17 @@
     "clangd": {
       "binary": {
         "arguments": ["--header-insertion=never"]
+      }
+    },
+    "discord_presence": {
+      "initialization_options": {
+        "state": "Working on {filename}:{line_number}",
+        "details": "In {workspace}",
+        "idle": {
+          "timeout": 300,
+          "action": "change_activity"
+        },
+        "git_integration": true
       }
     }
   }
