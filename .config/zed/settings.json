@@ -26,7 +26,7 @@
   },
   "auto_install_extensions": {
     "deno": true,
-    "discord-presence": true,
+    "discord-presence": false,
     "dockerfile": true,
     "elixir": true,
     "erlang": true,
@@ -77,7 +77,7 @@
     "show_close_button": "hover",
     "show_diagnostics": "all"
   },
-  "theme": "Bearded Theme Vivid Black",
+  "theme": "Discord Dark",
   "ui_font_size": 18.0,
   "terminal": {
     "font_family": "JetBrainsMono Nerd Font",
@@ -197,20 +197,27 @@
         }
       }
     },
+    "better-discord": {
+      "initialization_options": {
+        "application_id": "1576745109377253479",
+        "idle_timeout_secs": 300,
+        "idle_action": "show_idle",
+        "details": "📝 Editing {file_name} • Ln {line_number}, Col {column}",
+        "state": "📁 {workspace} • 🌿 {git_branch} • {file_name}",
+        "large_text": "Writing {language} • {line_count} lines in {file_name}",
+        "small_text": "Zed Editor • {workspace}",
+        "idle": {
+          "details": "☕ Taking a break from {file_name}",
+          "state": "📁 {workspace} • 🌿 {git_branch}"
+        },
+        "timer": "workspace",
+        "show_repository_button": true,
+        "buttons": [{ "label": "GitHub Profile", "url": "https://github.com/wioenena" }]
+      }
+    },
     "clangd": {
       "binary": {
         "arguments": ["--header-insertion=never"]
-      }
-    },
-    "discord_presence": {
-      "initialization_options": {
-        "state": "Working on {filename}:{line_number}",
-        "details": "In {workspace}",
-        "idle": {
-          "timeout": 300,
-          "action": "change_activity"
-        },
-        "git_integration": true
       }
     }
   }
