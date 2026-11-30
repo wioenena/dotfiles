@@ -26,7 +26,6 @@
   },
   "auto_install_extensions": {
     "deno": true,
-    "discord-presence": false,
     "dockerfile": true,
     "elixir": true,
     "erlang": true,
