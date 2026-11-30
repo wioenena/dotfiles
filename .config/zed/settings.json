@@ -192,7 +192,8 @@
           "prefix": "self"
         },
         "inlayHints": {
-          "closingBraceHints": { "enabled": false }
+          "closingBraceHints": { "enabled": false },
+          "chainingHints": { "enable": false }
         }
       }
     },
