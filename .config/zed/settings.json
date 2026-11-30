@@ -76,7 +76,7 @@
     "show_close_button": "hover",
     "show_diagnostics": "all"
   },
-  "theme": "Discord Dark",
+  "theme": "Discord Onyx",
   "ui_font_size": 18.0,
   "terminal": {
     "font_family": "JetBrainsMono Nerd Font",
