@@ -48,7 +48,8 @@
     "toml": true,
     "oxc": true,
     "catppuccin": true,
-    "dark-discord": true
+    "dark-discord": true,
+    "just": true
   },
   "autosave": {
     "after_delay": {
