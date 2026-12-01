@@ -165,6 +165,9 @@
     "TOML": {
       "show_edit_predictions": false,
       "language_servers": ["tombi"]
+    },
+    "Rust": {
+      "inlay_hints": { "enabled": false }
     }
   },
   "lsp": {
@@ -191,10 +194,6 @@
           },
           "preferPrelude": true,
           "prefix": "self"
-        },
-        "inlayHints": {
-          "closingBraceHints": { "enabled": false },
-          "chainingHints": { "enabled": false }
         }
       }
     },
