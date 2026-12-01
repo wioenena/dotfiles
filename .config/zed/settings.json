@@ -193,7 +193,7 @@
         },
         "inlayHints": {
           "closingBraceHints": { "enabled": false },
-          "chainingHints": { "enable": false }
+          "chainingHints": { "enabled": false }
         }
       }
     },
