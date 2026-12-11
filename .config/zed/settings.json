@@ -25,7 +25,6 @@
     "tree_view": true
   },
   "auto_install_extensions": {
-    "deno": true,
     "dockerfile": true,
     "elixir": true,
     "erlang": true,
