@@ -196,6 +196,11 @@
       }
     },
     "better-discord": {
+      "binary": {
+        "env": {
+          "BETTER_DISCORD_LOG": "better_discord_server=debug"
+        }
+      },
       "initialization_options": {
         "application_id": "1576745109377253479",
         "idle_timeout_secs": 300,
