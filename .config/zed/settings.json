@@ -5,6 +5,11 @@
   },
   "cursor_shape": "bar",
   "cli_default_open_behavior": "new_window",
+  "colorize_brackets": true,
+  "indent_guides": {
+    "enabled": true,
+    "coloring": "indent_aware"
+  },
   "project_panel": {
     "dock": "left"
   },
@@ -46,7 +51,6 @@
     "toml": true,
     "oxc": true,
     "catppuccin": true,
-    "dark-discord": true,
     "just": true
   },
   "autosave": {
